@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1002,
+  "structure": "umbrella",
+  "slug": "bestwebsitecreation-111",
+  "project": "web-design-australia-what-to-expect-317297f0fb81da8038225de6064",
+  "parent_t1_ref": "bestwebsitecreation-155",
+  "node_role": "feeder",
+  "money_target": "bestwebsitecreation.com.au",
+  "primary_kw": "web design australia what to expect",
+  "intended_url": "http://web-design-australia-what-to-expect-317297f0fb81da8038225de6064.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "cf972a4e09aaa39e",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/bestwebsitecreation-155/",
+      "anchor": "web design australia pros and cons explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
